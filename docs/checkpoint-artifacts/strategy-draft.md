@@ -19,15 +19,19 @@ This checkpoint also contributes directly to the project's community strategy. G
 
 ## Product Strategy Summary
 
-The product strategy focuses GradEval360 on completing and stabilizing the full annual evaluation lifecycle for Graduate Assistants, mentors, and administrators. The current workflow is status-driven, progressing from expectation setting through final evaluation. The strategy emphasizes role-specific actions, reliable validation, administrator visibility, and maintainable workflow logic.
+The product strategy aligns GradEval360 with the SLU GA Performance Portal vision: a centralized, single-sign-on platform that standardizes the annual Graduate Assistant evaluation process across units while allowing flexibility in evaluation instruments.
 
-Key product priorities include:
+**Completed this semester:**
+- Full 8-step annual evaluation workflow (`AwaitingExpectationSetting` through `AwaitingMentorFinalization` and `FinalEvaluated`) with role-scoped actions for GAs, mentors, and unit administrators.
+- Okta SSO integration via Better Auth (with unit-scoped authorization via `user_units`) and in-app workflow notifications.
+- Admin oversight tools, including role-scoped dashboard progress tiles, the Visualizations page (by academic year and unit), the GA Roster view, and Audit Logs.
 
-- Complete the end-to-end workflow through `FinalEvaluated`.
-- Make each user's next action clear from their role and appointment status.
-- Preserve structured evaluation records across expectation setting, self-evaluation, mentor evaluation, and admin sign-off.
-- Strengthen testing around shared schemas, workflow transitions, and API behavior.
-- Validate the flow with representative users before expanding scope.
+**Future work for next semester:**
+- **Mid-year check-in (Checkpoint B)** with student self-checks, mentor quick ratings, meeting confirmation, and guided improvement plans.
+- **Confidential mentor feedback channel** stored separately and restricted strictly to the Dean's Office / Central Grad Ed.
+- **Expanded 5-role permissions** (separating Program Directors, Dean's Office / Central Grad Ed, and System Admins) and university-wide reporting dashboards.
+- **Template library & unit-specific forms**, goal libraries, artifact uploads, and `Unsatisfactory` rating safeguards.
+- **Email alerts/reminders, Banner/Workday HR sync (or CSV import), and PDF/CSV exports.**
 
 ## Community Strategy Summary
 
