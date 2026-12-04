@@ -1,5 +1,7 @@
 # Community Strategy Draft
 
+Last updated/reviewed: 4 Dec. 2026
+
 ## Community Purpose
 
 GradEval360 needs a contributor community that can help maintain and extend a role-based evaluation platform for Graduate Assistant lifecycle work. Because the project is still early, the community strategy should prioritize clarity, onboarding, and sustainable handoff before broad outreach.
